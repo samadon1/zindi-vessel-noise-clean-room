@@ -516,7 +516,7 @@ def main():
         margin-bottom: 6pt;
       }
       @bottom-left {
-        content: "Zindi Underwater Vessel Noise Challenge (French Embassy in South Africa)  |  samwell";
+        content: "Zindi Underwater Vessel Noise Challenge (French Embassy in South Africa)  |  Samuel Donkor (samwell)";
         font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
         font-size: 6.8pt;
         color: #64748B;

@@ -1,6 +1,6 @@
 # Separating Added Vessel Passages from Ocean Ambient Noise and Mapping Calibrated Relative Acoustic Activity Across Ten South African Hydrophone Stations
 
-**Author:** samwell | **Venue:** Zindi Underwater Vessel Noise Challenge (French Embassy in South Africa) | **Compliance:** 100% Clean-Room Pipeline (Zero `Test.csv` Fitting or Diagnostics; Declared VTUAD v1.3.2 Strict, CC BY 4.0)
+**Author:** Samuel Donkor (samwell) | **Venue:** Zindi Underwater Vessel Noise Challenge (French Embassy in South Africa) | **Compliance:** 100% Clean-Room Pipeline (Zero `Test.csv` Fitting or Diagnostics; Declared VTUAD v1.3.2 Strict, CC BY 4.0)
 
 **Terminology Note:** Because the released South African archive contains uncalibrated, unlabelled third-octave band exports without verified AIS ground truth or hydrophone sensitivity curves, all spatial and temporal maps report **relative acoustic activity** and **calibrated within-window excess**, never absolute sound pressure levels (dB re 1 µPa) or vessel counts.
 
