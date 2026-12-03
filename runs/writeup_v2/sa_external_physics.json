@@ -1,0 +1,28 @@
+{
+  "out_of_band_62col_validation": {
+    "n_windows_infra": 1920,
+    "n_windows_ultra": 1280,
+    "r_msfd_ex10_vs_withheld_10_25Hz_infra": 0.627,
+    "r_msfd_ex10_vs_withheld_12_40kHz_shrimp": 0.3794,
+    "r_selectivity_LFminusHF_vs_10_25Hz_infra": 0.1412,
+    "r_selectivity_LFminusHF_vs_12_40kHz_shrimp": -0.4026,
+    "r_sabg_lf_vs_10_25Hz_infra": -0.0948,
+    "r_sabg_lf_vs_12_40kHz_shrimp": -0.1177
+  },
+  "recorder_swap_specificity": {
+    "n_deployments": 14,
+    "raw_gain_min_db": 57.98,
+    "raw_gain_max_db": 89.89,
+    "raw_gain_span_db": 31.91,
+    "c1_wide49_val_max_site_mean": 0.00129,
+    "c3_unet49_all_max_site_mean": 0.00096
+  },
+  "within_recorder_season_matched_shocks": {
+    "richards_bay_rec7005_JanMay_2023_db": 5.339,
+    "richards_bay_rec7005_JanMay_2024_redsea_db": 11.961,
+    "st_croix_recStCroix_AprAug_2022_2023_db": 5.458,
+    "st_croix_recStCroix_AprAug_2024_redsea_db": 6.13,
+    "st_croix_rec6509B_MayJul_2023_db": 5.522,
+    "st_croix_rec6509B_MayJul_2024_redsea_db": 3.912
+  }
+}

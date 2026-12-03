@@ -1,0 +1,10 @@
+model,simulator,arch,n_sites,clean_vs,stat_vs,dr_vs,mean_3reg,lb_id,public_lb
+v20_wide49_val,"World-1 (Legendre, p_drift=0.15)",WideFreqResNet (24.7M),5,0.98057,0.98036,0.98066,0.98053,ugNnGWeM,0.98358
+v23_wide53_a50,"World-1 (Legendre, a50, p_drift=0)",WideFreqResNet (24.7M),5,0.98029,0.98351,0.97991,0.98124,,
+v22_wide69_val,"World-1 (Legendre, clean69)",WideFreqResNet (24.7M),5,0.97763,0.98086,0.97805,0.97885,,
+v22_wide53_val,"World-1 (Legendre, a0, p_drift=0)",WideFreqResNet (24.7M),5,0.98339,0.98321,0.98189,0.98283,NzgnXN4g,0.977915
+v22_axial53_val,"World-1 (Legendre, a0, p_drift=0)",MultiScaleAxialNet (21.8M),5,0.98095,0.98229,0.98053,0.98126,,
+v22_unet53_all,"World-1 (Legendre, 10-site)",FreqPyramidUNet 2D-RoPE (15.6M),10,0.98578,0.98602,0.98058,0.98413,,
+v25_wide73_fast,"World-2 (RBF-GP DR, clean73)",WideFreqResNet-XL (44.2M),5,0.98305,0.98083,0.98551,0.98313,,
+v25_axial73_fast,"World-2 (RBF-GP DR, clean73)",MultiScaleAxialNet (21.8M),5,0.97997,0.98172,0.98248,0.98139,,
+v25_unet73_fast,"World-2 (RBF-GP DR, 10-site)",FreqPyramidUNet 2D-RoPE (15.6M),10,0.98102,0.98241,0.98359,0.98234,,

@@ -1,0 +1,68 @@
+{
+  "self_vs": {
+    "irls_ar1_bg (current)": {
+      "act_db_rmse": 10.5228,
+      "b04_db_rmse": 5.3566,
+      "all_tot_rmse": 0.30044,
+      "act_tot_rmse": 0.16765
+    },
+    "Bridge-min (local)": {
+      "act_db_rmse": 12.8816,
+      "b04_db_rmse": 5.5318,
+      "all_tot_rmse": 0.29981,
+      "act_tot_rmse": 0.13583
+    },
+    "SABackgroundNet (NEW)": {
+      "act_db_rmse": 4.6604,
+      "b04_db_rmse": 3.3902,
+      "all_tot_rmse": 0.02572,
+      "act_tot_rmse": 0.02355
+    },
+    "cov95_all": 0.9799,
+    "cov95_act": 0.9476
+  },
+  "clean_vs": {
+    "irls_ar1_bg (current)": {
+      "act_db_rmse": 3.1875,
+      "b04_db_rmse": 3.8016,
+      "all_tot_rmse": 0.33892,
+      "act_tot_rmse": 0.09189
+    },
+    "Bridge-min (local)": {
+      "act_db_rmse": 5.0521,
+      "b04_db_rmse": 3.5988,
+      "all_tot_rmse": 0.36804,
+      "act_tot_rmse": 0.09135
+    },
+    "SABackgroundNet (NEW)": {
+      "act_db_rmse": 9.6632,
+      "b04_db_rmse": 6.1594,
+      "all_tot_rmse": 0.2568,
+      "act_tot_rmse": 0.25812
+    },
+    "cov95_all": 0.891,
+    "cov95_act": 0.4617
+  },
+  "v5_vs": {
+    "irls_ar1_bg (current)": {
+      "act_db_rmse": 4.3516,
+      "b04_db_rmse": 5.8814,
+      "all_tot_rmse": 0.40927,
+      "act_tot_rmse": 0.11676
+    },
+    "Bridge-min (local)": {
+      "act_db_rmse": 5.5436,
+      "b04_db_rmse": 4.9072,
+      "all_tot_rmse": 0.43163,
+      "act_tot_rmse": 0.11067
+    },
+    "SABackgroundNet (NEW)": {
+      "act_db_rmse": 10.1564,
+      "b04_db_rmse": 6.8115,
+      "all_tot_rmse": 0.23704,
+      "act_tot_rmse": 0.23848
+    },
+    "cov95_all": 0.8822,
+    "cov95_act": 0.4687
+  }
+}

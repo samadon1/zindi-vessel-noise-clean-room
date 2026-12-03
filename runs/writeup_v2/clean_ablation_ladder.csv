@@ -1,0 +1,15 @@
+stage,model,params_M,clean_vt,clean_vs,roc_auc_vs,hull_disjoint_vs,public_lb,lb_roc_auc,note
+B0,Constant 0.10 baseline,0.0,0.75990,0.75956,0.5000,0.77391,0.753868,—,Official starter constant
+B1,"Structural excess (no training, raw)",0.0,0.62630,0.64190,0.6483,—,,,Total transient excess (confuses ambient decoys)
+B2,Structural excess x 0.50 class prior,0.0,0.77511,0.78573,0.6483,—,,,50/50 vessel-vs-ambient class prior
+B3,Factorized LightGBM (tabular window summary),0.1,0.80554,0.79666,0.8640,—,,,Window-level GBDT baseline
+C1,"v20_clean_wide49_val (WideFreqResNet, 5 clean 15/15 sites)",24.65,0.97755,0.97952,0.9898,0.92001,0.983580,0.93511,Best single clean-room LB (ugNnGWeM)
+C2,v20_clean_wide49_all (+incomplete_windows + site_alpha=0.5),24.65,0.97941*,0.98184*,0.9867,—,0.978827,0.92356,Negative ablation: interior gaps + quiet-bay dilution (9gGkS7mS)
+C3,"v20_clean_unet49_all (FreqPyramidUNet 2D-RoPE, 10-site)",15.59,0.98277*,0.98329*,0.9888,0.93763,0.979380,0.93169,"Global 2D-RoPE (-37% params, +0.0081 LB AUC vs C2, boszRvKD)"
+C4,"v20_clean_unet49_val (FreqPyramidUNet 2D-RoPE, 5-site)",15.59,0.97751,0.98237,0.9912,0.94224,0.974617,0.93013,"5-site 2D-RoPE (-27.8% hull RMSE vs C1; needs 10-site C3, 31EP6J7P)"
+C5,0.58 C4 + 0.42 C1 (2-family held-out clean_vs inv-MSE),40.24,—,0.98452,0.9918,0.94224,0.982170,0.93024,-17.5% orthogonal ensemble RMSE bonus (d5YrG9ca)
+C6,"v22_clean_wide53_val (clean53, site_alpha=0.0, p_drift=0.0)",24.66,0.97909,0.98339,0.9877,—,0.977915,0.93858,Highest clean-room LB ROC-AUC (0.9386); 71.8% port skew hurts RMSE (NzgnXN4g)
+C7,qtD5XYKe (3-fam balanced: 0.40 C1 + 0.30 v22u + 0.15 C6 + 0.15 v22a),86.7,—,0.98427,0.9862,—,0.983856,0.93324,Best clean-room Public LB (qtD5XYKe; 3-regime mean 0.98372)
+C8,WCFTBwPV (v24 3-fam + SABackgroundNet + bg_sd_pow=0.50),131.6,—,0.98506,0.9881,—,0.983361,0.93620,Negative ablation: bg_sd_pow bias + learned-BG synthetic-blob overfit (WCFTBwPV)
+C9,"Dwsg7ztb (v25_clean_dr 3-fam RBF-GP multipath, clean73, zero-bias)",81.69,0.97981,0.98328,0.9854,—,0.980970,0.93296,"Negative ablation: DR support truncation (dur<=2.4m, snr<=15dB; dr_vs 0.98563, Dwsg7ztb)"
+C10,V8Q3b73K (Cross-Sim 8-model: 70% strict-unseen 5-site + 30% 10-site UNet),193.0,—,0.98446,0.9870,—,0.983351,0.93384,"#1 across all 3 unseen regimes (mean 0.98471; +0.00238 LB recovery vs C9, V8Q3b73K)"
